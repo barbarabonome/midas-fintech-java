@@ -1,7 +1,7 @@
 {
   "info": {
     "name": "Midas API Collection",
-    "description": "Collection completa da Midas API - Sistema de gestão financeira pessoal",
+    "description": "Collection completa da Midas API - Sistema de gestao financeira pessoal",
     "version": "1.0.0",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },

@@ -1,8 +1,8 @@
 spring:
   datasource:
     url: ${ORACLE_URL}
-    username: ${ORACLE_USER}
-    password: ${ORACLE_PASSWORD}
+    username: rm560431
+    password: 090799
     driver-class-name: oracle.jdbc.OracleDriver
 
   jpa:

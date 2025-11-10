@@ -15,7 +15,7 @@ import java.time.LocalDateTime;
 @Component
 @RequiredArgsConstructor
 @Slf4j
-// este código foi gerado com a ajuda do claude ai
+// este codigo foi gerado com a ajuda do claude ai
 public class DataInitializer implements CommandLineRunner {
 
     private final AccountRepository accountRepository;
@@ -33,16 +33,16 @@ public class DataInitializer implements CommandLineRunner {
             contaCorrente = accountRepository.save(contaCorrente);
 
             Account contaPoupanca = new Account();
-            contaPoupanca.setNome("Conta Poupança");
+            contaPoupanca.setNome("Conta Poupanca");
             contaPoupanca.setSaldo(new BigDecimal("5000.00"));
             contaPoupanca = accountRepository.save(contaPoupanca);
 
-            // Criar transações
+            // Criar transacoes
             Transaction transaction1 = new Transaction();
             transaction1.setValor(new BigDecimal("500.00"));
             transaction1.setData(LocalDateTime.of(2024, 1, 15, 10, 30));
             transaction1.setTipo(Transaction.TransactionType.RECEITA);
-            transaction1.setDescricao("Salário");
+            transaction1.setDescricao("Salario");
             transaction1.setAccount(contaCorrente);
             transactionRepository.save(transaction1);
 

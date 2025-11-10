@@ -4,7 +4,7 @@ API REST desenvolvida em Java com Spring Boot para gestão financeira pessoal, a
 
 **🔗 Repositório GitHub:** [midas-fintech repo](https://github.com/viniruggeri/midas-fintech-java)
 
-## 📋 Descrição do Problema
+## 📋 Descricao do Problema
 
 O sistema resolve o problema de controle financeiro pessoal, permitindo:
 - Gerenciar contas bancárias
